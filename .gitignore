@@ -1,0 +1,30 @@
+# Python generated files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Secrets and local environment files
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+secrets.txt
+
+# Local logs and temporary files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Local backups and editor artifacts
+*_backup.py
+*_before_hmac.py
+server_crc_before_repair.py
+*.swp
+*.swo
+
+# Virtual environments
+.venv/
+venv/
+ENV/
